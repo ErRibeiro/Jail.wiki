@@ -1,0 +1,1 @@
+An underground jail which got infected by devilish creatures. You must escape alive with the equipment the guards carried.
