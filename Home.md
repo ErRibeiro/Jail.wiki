@@ -1,3 +1,3 @@
 Welcome to the UndergroundJail wiki!
 
-### [Theme]()
+### [Theme](https://github.com/ErRibeiro/UndergroundJail/wiki/Theme)
