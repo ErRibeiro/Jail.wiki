@@ -1,4 +1,4 @@
-Welcome to the UndergroundJail wiki!
+Welcome to the Jail wiki!
 
 ### [Theme](https://github.com/ErRibeiro/UndergroundJail/wiki/Theme)
 ### [Areas](https://github.com/ErRibeiro/UndergroundJail/wiki/Areas)
