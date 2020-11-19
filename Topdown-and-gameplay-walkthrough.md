@@ -1,0 +1,6 @@
+### **First Encounters**
+![image](https://user-images.githubusercontent.com/71297100/99636855-a23e5b80-2a09-11eb-8d7a-a171bd61da15.png)
+* On the first encounter, I want the player to spawn/wake up from a long sleep on his prisoner bed and find a small swarmer type enemy on the floor across from his room. The enemy will not have line of sight at first which will give the player breathing room to find a shotgun near his bed. After killing the small swarmer, the player will leave the room and walk into the dinning area where a ranged type enemy will be alone near the one of the tables. After killing the enemy, he will walk across to the other side of the dinning area and encounter two more ranged enemies.
+* After clearing the "Cells" room, the player will walk into the "Inside Hall" where he will hear an enemy nearby. A single melee enemy will be visible across from the debris in this destroyed hallway and multiple enemies will be spotted at the other end of the hall (very far away).
+
+* Optional encounters - Inside of "Cells" the player will be able to acquire a more powerful gun by taking on multiple swarmers inside on of the rooms. These swarmers will be next to a explosive on the ground which will quickly eliminate them if you shoot it. This explosion could kill you if you are not careful.
