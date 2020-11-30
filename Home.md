@@ -5,3 +5,4 @@ Welcome to the Jail wiki!
 ### [Bubble Diagram/Map](https://github.com/ErRibeiro/Jail/wiki/Bubble-Diagram-Map)
 ### [Enemies](https://github.com/ErRibeiro/UndergroundJail/wiki/Enemies)
 ### [Topdown and gameplay walkthrough](https://github.com/ErRibeiro/Jail/wiki/Topdown-and-gameplay-walkthrough)
+### [Metrics](https://github.com/ErRibeiro/Jail/wiki/Metrics)
