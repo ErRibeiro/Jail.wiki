@@ -1,13 +1,13 @@
-How many Quake units tall and wide is your player?
-*  2w3h
-How many Quake units for your narrowest path you want to use?
-* 3
-How wide is the standard path?
-* 5 standard path, 10 wide paths
-How wide are doorways?
-* regular doors are 3w5h and gates are 6w8h
-What is the height and width of standard cover?
-* 3w2h
+* How many Quake units tall and wide is your player?
+1. 2w3h
+* How many Quake units for your narrowest path you want to use?
+1. 3
+* How wide is the standard path?
+1. 5 standard path, 10 wide paths
+* How wide are doorways?
+1. regular doors are 3w5h and gates are 6w8h
+* What is the height and width of standard cover?
+1. 3w2h
 * How tall is a standard jump up?
 1. 2h
 * How far is a standard jump forward (should feel natural and easy)
