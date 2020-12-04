@@ -6,3 +6,4 @@ Welcome to the Jail wiki!
 ### [Enemies](https://github.com/ErRibeiro/UndergroundJail/wiki/Enemies)
 ### [Topdown and gameplay walkthrough](https://github.com/ErRibeiro/Jail/wiki/Topdown-and-gameplay-walkthrough)
 ### [Metrics](https://github.com/ErRibeiro/Jail/wiki/Metrics)
+### [Greybox](https://github.com/ErRibeiro/Jail/wiki/Greybox)
