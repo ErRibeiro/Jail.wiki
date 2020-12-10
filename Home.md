@@ -8,3 +8,4 @@ Welcome to the Jail wiki!
 ### [Metrics](https://github.com/ErRibeiro/Jail/wiki/Metrics)
 ### [Greybox](https://github.com/ErRibeiro/Jail/wiki/Greybox)
 ### [Gameplay](https://github.com/ErRibeiro/Jail/wiki/Gameplay)
+### [PlayTesting](https://github.com/ErRibeiro/Jail/wiki/PlayTesting)
