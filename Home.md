@@ -9,3 +9,6 @@ Welcome to the Jail wiki!
 ### [Greybox](https://github.com/ErRibeiro/Jail/wiki/Greybox)
 ### [Gameplay](https://github.com/ErRibeiro/Jail/wiki/Gameplay)
 ### [PlayTesting](https://github.com/ErRibeiro/Jail/wiki/PlayTesting)
+### [Textures and lighting](https://github.com/ErRibeiro/Jail/wiki/Textures-and-lighting)
+
+Textures and lighting
