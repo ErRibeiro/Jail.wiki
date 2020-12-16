@@ -5,7 +5,8 @@
 1. Play the map.
 2. Answer questions on a Microsoft Forms.
 
-![image](https://user-images.githubusercontent.com/71297100/101827962-90c30d80-3af6-11eb-9c5b-42006ab4ab67.png)
+![image](![image](https://user-images.githubusercontent.com/71297100/102314339-e7d24380-3f37-11eb-8a02-c0bf84ebb5ec.png)
+
 
 > Biggest priorities after first play test.
 1. Improve pacing. Reduce amount of enemies in the beginning.
