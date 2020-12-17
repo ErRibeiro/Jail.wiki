@@ -27,3 +27,5 @@
 1. Play the map.
 2. Answer questions on a Microsoft Forms.
 
+> According to this data, my ratings went up. I think it mostly has to do with the way the map looks and the atmosphere it presents.
+> The notes refereed to small little mistakes in monster placement and loot. I have already taken action and moved the monsters so that they aren't stuck anymore and the loot so that they show better. 
