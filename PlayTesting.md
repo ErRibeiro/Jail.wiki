@@ -5,7 +5,7 @@
 1. Play the map.
 2. Answer questions on a Microsoft Forms.
 
-![image](![image](https://user-images.githubusercontent.com/71297100/102314339-e7d24380-3f37-11eb-8a02-c0bf84ebb5ec.png)
+![image](https://user-images.githubusercontent.com/71297100/102531274-a50f8900-4067-11eb-90e8-f6a0f2f976a2.png)
 
 
 > Biggest priorities after first play test.
