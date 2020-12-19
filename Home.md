@@ -10,3 +10,4 @@ Welcome to the Jail wiki!
 ### [Gameplay](https://github.com/ErRibeiro/Jail/wiki/Gameplay)
 ### [PlayTesting](https://github.com/ErRibeiro/Jail/wiki/PlayTesting)
 ### [Textures and lighting](https://github.com/ErRibeiro/Jail/wiki/Textures-and-lighting)
+### [Final map walkthrough video](https://github.com/ErRibeiro/Jail/wiki/Final-map-walkthrough-video)
